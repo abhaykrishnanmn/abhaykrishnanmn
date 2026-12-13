@@ -1,4 +1,5 @@
-ABHAY KRISHNAN M N
+## ABHAY KRISHNAN M N
+
 Ideas → Innovation → Impact.
 
 Passionate about technology, artificial intelligence, innovation, and exploring what’s next.
