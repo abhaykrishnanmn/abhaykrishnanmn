@@ -9,10 +9,6 @@ Driven by curiosity, continuous learning, and the belief that innovation can mak
 
 Believing in the power of ideas, technology, and collaboration to create meaningful contributions, solve real-world challenges, and help shape a smarter, better, and more sustainable future.
 
-✦ CONNECT
-
-LinkedIn (https://www.linkedin.com/in/abhay-krishnan-m-n) · GitHub (https://github.com/abhaykrishnanmn)
-
 ⸻
 
 THINK BEYOND. BUILD BOLDLY. CREATE IMPACT.
